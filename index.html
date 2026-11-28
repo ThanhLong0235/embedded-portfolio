@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bùi Thanh Long — Embedded Hardware & Firmware Engineer</title>
-  <meta name="description" content="Hồ sơ năng lực Bùi Thanh Long — Kỹ sư R&D Phần cứng & Firmware Nhúng với 30+ dự án thương mại & công nghiệp: STM32, ESP32-S3, FreeRTOS, 4G LTE/LoRa/Ethernet IoT, Điện tử công suất & Thiết kế PCB 2–4 lớp." />
+  <meta name="description" content="Hồ sơ năng lực Bùi Thanh Long — Kỹ sư R&D Phần cứng & Firmware Nhúng với 30+ dự án thương mại & công nghiệp: STM32, ESP32-S3, FreeRTOS, 4G LTE/LoRa/Ethernet IoT, Điện tử công suất & Thiết kế PCB 2 lớp." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -73,10 +73,10 @@
 
             <div class="hero-summary">
               <p data-i18n="vi">
-                Làm chủ trọn quy trình phát triển sản phẩm điện tử & tự động hóa qua <strong>30+ dự án thực tế</strong>: từ thiết kế Schematic, Layout PCB 2–4 lớp đến lập trình Firmware <strong>Bare-metal / FreeRTOS</strong>, đo kiểm tải và bàn giao sản xuất SMT.
+                Làm chủ trọn quy trình phát triển sản phẩm điện tử & tự động hóa qua <strong>30+ dự án thực tế</strong>: từ thiết kế Schematic, Layout PCB 2 lớp đến lập trình Firmware <strong>Bare-metal / FreeRTOS</strong>, đo kiểm tải và bàn giao sản xuất SMT.
               </p>
               <p data-i18n="en">
-                Full-cycle Embedded R&D Engineer across <strong>30+ commercial & industrial projects</strong> — owning products from schematic capture and 2–4 layer PCB layout to <strong>Bare-metal / FreeRTOS</strong> firmware, load validation, and SMT mass production.
+                Full-cycle Embedded R&D Engineer across <strong>30+ commercial & industrial projects</strong> — owning products from schematic capture and 2-layer PCB layout to <strong>Bare-metal / FreeRTOS</strong> firmware, load validation, and SMT mass production.
               </p>
             </div>
 
@@ -170,7 +170,115 @@
         </div>
 
         <div class="pillars-grid">
-          <!-- Pillar 1: Firmware & RTOS -->
+          <!-- Pillar 1: Analog Front-End, Differential Sensing & Audio -->
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <div class="pillar-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h3l2.5-6 4 12 3-8 2 2H22"/></svg>
+              </div>
+              <h3>
+                <span data-i18n="vi">Analog, Đo Lường Vi Sai & Âm Thanh</span>
+                <span data-i18n="en">Analog Front-End, Differential Sensing & Audio</span>
+              </h3>
+            </div>
+            <ul class="pillar-list">
+              <li>
+                <span data-i18n="vi">Đo cầu vi sai / loadcell & đầu dò <code>RTD</code> bằng <code>Sigma-Delta ADC 16/24-bit</code> tích hợp <code>PGA</code>; đo công nghiệp <code>4–20mA</code>, <code>0–10V</code>, dòng & áp cách ly.</span>
+                <span data-i18n="en">16/24-bit Sigma-Delta differential bridge/loadcell & <code>RTD</code> <code>ADC</code> with <code>PGA</code>; <code>4–20mA</code>, <code>0–10V</code> & isolated current/voltage sensing.</span>
+              </li>
+              <li>
+                <span data-i18n="vi">Khuếch đại & lọc tín hiệu <code>Op-Amp</code>, mạch shunt vi sai low-side, tách xung <code>BEMF</code> bằng comparator & <code>RF LNA</code>.</span>
+                <span data-i18n="en"><code>Op-Amp</code> signal conditioning & filtering, low-side differential shunt amp, <code>BEMF</code> comparator sensing & <code>RF LNA</code>.</span>
+              </li>
+              <li>
+                <span data-i18n="vi">Âm thanh số <code>I2S DAC</code>, khuếch đại công suất loa <code>Class-D / Class-AB</code>, tiền khuếch đại & phát giọng nói / MP3 / còi đa âm.</span>
+                <span data-i18n="en"><code>I2S DAC</code> digital audio, <code>Class-D / Class-AB</code> speaker amplifiers, audio pre-amps & voice/MP3/tone output.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Pillar 2: Power Electronics, Motor Drives & Dimmers -->
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <div class="pillar-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <h3>
+                <span data-i18n="vi">Điện Tử Công Suất, Động Cơ & Điều Áp</span>
+                <span data-i18n="en">Power Electronics, Motor Drives & Dimmers</span>
+              </h3>
+            </div>
+            <ul class="pillar-list">
+              <li>
+                <span data-i18n="vi">Nguồn <code>AC-DC</code> & <code>DC-DC</code> buck/boost cách ly/không cách ly, <code>LDO</code>; sạc xả solar & pin; bảo vệ ngược cực/inrush <code>MOSFET</code>, <code>TVS/ESD/PTC/EMI</code> & cách ly quang.</span>
+                <span data-i18n="en"><code>AC-DC</code> & isolated/non-isolated <code>DC-DC</code> buck/boost SMPS, <code>LDO</code> regulators; solar & battery charge/discharge; reverse-polarity/inrush <code>MOSFET</code> & <code>TVS/ESD/PTC/EMI</code>/opto protection.</span>
+              </li>
+              <li>
+                <span data-i18n="vi">Điều khiển <code>DC PWM</code> cầu H <code>MOSFET</code>, phần cứng <code>BLDC / FOC</code> 3 pha, đóng cắt <code>IGBT / Thyristor</code>, dimmer cắt pha AC điểm không <code>TRIAC / Thyristor</code> đa kênh & <code>SSR</code>.</span>
+                <span data-i18n="en"><code>DC PWM</code> H-bridge <code>MOSFET</code>, 3-phase <code>BLDC / FOC</code> hardware, <code>IGBT / Thyristor</code> switching, multi-channel zero-cross AC phase-angle <code>TRIAC / Thyristor</code> dimmers & <code>SSR</code> load control.</span>
+              </li>
+              <li>
+                <span data-i18n="vi">Bo mạch máy pha cà phê 1–3 Group, máy sấy & điều nhiệt công nghiệp, máy điện phân & cơ cấu chấp hành ô tô <code>12V/24V</code>.</span>
+                <span data-i18n="en">Controllers for 1–3 group espresso machines, industrial dryers & thermal controllers, electrolyzers & <code>12V/24V</code> automotive actuators.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Pillar 3: Embedded Buses & Industrial Fieldbus -->
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <div class="pillar-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M5 9v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M12 14v1"/></svg>
+              </div>
+              <h3>
+                <span data-i18n="vi">Chuẩn Giao Tiếp Nhúng & Công Nghiệp</span>
+                <span data-i18n="en">Embedded Buses & Industrial Fieldbus</span>
+              </h3>
+            </div>
+            <ul class="pillar-list">
+              <li>
+                <span data-i18n="vi">Bus ngoại vi: <code>I2C</code> (bao gồm I2C cách ly & DMA), <code>SPI / SPI-DMA</code>, <code>UART</code> (DMA idle-line, gói tin CRC/ACK-NACK) & <code>1-Wire</code>.</span>
+                <span data-i18n="en">Peripheral buses: <code>I2C</code> (incl. galvanically isolated I2C & DMA), <code>SPI / SPI-DMA</code>, <code>UART</code> (DMA idle-line & framed CRC/ACK-NACK) & <code>1-Wire</code>.</span>
+              </li>
+              <li>
+                <span data-i18n="vi">Fieldbus công nghiệp: <code>RS-485 Modbus RTU</code> cách ly (Master/Slave), <code>CAN Bus</code> & ngõ vào/ra <code>PLC 24V DI/DO</code> cách ly quang.</span>
+                <span data-i18n="en">Industrial fieldbus: isolated <code>RS-485 Modbus RTU</code> (Master/Slave), <code>CAN Bus</code> & opto-isolated <code>24V PLC DI/DO</code>.</span>
+              </li>
+              <li>
+                <span data-i18n="vi">Mạng <code>Ethernet</code> & <code>Modbus TCP</code>, <code>USB Device CDC</code> thuần, cổng <code>Type-C</code> & cầu chuyển <code>USB-UART</code> cách ly.</span>
+                <span data-i18n="en"><code>Ethernet</code> & <code>Modbus TCP</code> networking, native <code>USB Device CDC</code>, <code>Type-C</code> & isolated <code>USB-UART</code> bridges.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Pillar 4: IoT Wireless, Embedded WebServer & HMI -->
+          <article class="pillar-card">
+            <div class="pillar-top">
+              <div class="pillar-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"/></svg>
+              </div>
+              <h3>
+                <span data-i18n="vi">IoT Không Dây, WebServer Nhúng & HMI</span>
+                <span data-i18n="en">IoT Wireless, Embedded WebServer & HMI</span>
+              </h3>
+            </div>
+            <ul class="pillar-list">
+              <li>
+                <span data-i18n="vi">Không dây & di động: <code>Wi-Fi</code>, <code>BLE</code>, <code>LoRa</code>, <code>Sub-GHz RF (433 MHz) / 2.4 GHz RF</code>, <code>RFID/UHF</code> & Gateway <code>4G LTE</code> (PPPoS/SMS) dự phòng đa kênh.</span>
+                <span data-i18n="en">Wireless & cellular: <code>Wi-Fi</code>, <code>BLE</code>, <code>LoRa</code>, <code>Sub-GHz RF (433 MHz) / 2.4 GHz RF</code>, <code>RFID/UHF</code> & <code>4G LTE</code> (PPPoS/SMS) multi-link failover gateways.</span>
+              </li>
+              <li>
+                <span data-i18n="vi"><code>HTTP & AsyncWebServer</code> nhúng, <code>WebSockets</code>, <code>SPIFFS/LittleFS</code>, cấu hình SoftAP, API CSV/JSON, <code>MQTT TLS (X.509)</code> & cập nhật <code>OTA</code>.</span>
+                <span data-i18n="en">Embedded <code>HTTP & AsyncWebServer</code>, <code>WebSockets</code>, <code>SPIFFS/LittleFS</code>, SoftAP provisioning, CSV/JSON APIs, <code>MQTT</code> over <code>TLS (X.509)</code> & <code>OTA</code> updates.</span>
+              </li>
+              <li>
+                <span data-i18n="vi">Giao diện cảm ứng <code>HMI</code> vẽ đồ thị sóng, ma trận LED <code>HUB75</code> & màn hình LCD, ghi dữ liệu <code>SD FatFs</code> & <code>USB CSV</code>.</span>
+                <span data-i18n="en">Touchscreen waveform <code>HMI</code>, <code>HUB75</code> LED matrix & LCD displays, <code>SD FatFs</code> & <code>USB CSV</code> data logging.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Pillar 5: Firmware, RTOS & Control Algorithms -->
           <article class="pillar-card">
             <div class="pillar-top">
               <div class="pillar-icon">
@@ -183,97 +291,43 @@
             </div>
             <ul class="pillar-list">
               <li>
-                <span data-i18n="vi">Kiến trúc <code>Bare-metal</code> & đa nhiệm <code>FreeRTOS</code> trên <code>STM32</code>, <code>ESP32 / ESP32-S3</code>, <code>WCH RISC-V</code>.</span>
-                <span data-i18n="en">Deterministic <code>Bare-metal</code> & multi-tasking <code>FreeRTOS</code> across <code>STM32</code>, <code>ESP32-S3</code>, and <code>RISC-V</code>.</span>
+                <span data-i18n="vi">Kiến trúc <code>Bare-metal</code> & đa nhiệm <code>FreeRTOS</code> trên <code>STM32</code>, <code>ESP32/ESP8266</code>, <code>WCH RISC-V</code>, <code>Nuvoton 8051</code>, <code>STM8</code>, <code>PIC</code> & <code>AVR</code>.</span>
+                <span data-i18n="en"><code>Bare-metal</code> & <code>FreeRTOS</code> multitasking across <code>STM32</code>, <code>ESP32/ESP8266</code>, <code>WCH RISC-V</code>, <code>Nuvoton 8051</code>, <code>STM8</code>, <code>PIC</code> & <code>AVR</code>.</span>
               </li>
               <li>
-                <span data-i18n="vi">Thu thập <code>ADC + DMA</code>, điều khiển vòng kín <code>PID</code>, Encoder & Flowmeter.</span>
-                <span data-i18n="en">High-speed <code>ADC + DMA</code>, closed-loop <code>PID</code>, Encoder & Flowmeter control.</span>
+                <span data-i18n="vi">Thu thập <code>ADC+DMA</code>, <code>PWM</code> lệch pha & bù đồng bộ, Input Capture, điều khiển vòng kín <code>PID</code>, phản hồi Hall/Encoder/Flowmeter & FSM công nghiệp/robot.</span>
+                <span data-i18n="en"><code>ADC+DMA</code> acquisition, synchronized phase-shifted & complementary <code>PWM</code>, Input Capture, closed-loop <code>PID</code> control, Hall/encoder/flowmeter feedback & industrial/robotics FSMs.</span>
               </li>
               <li>
-                <span data-i18n="vi">Tối ưu pin <code>Deep-Sleep</code>, lưu trữ Flash/EEPROM kèm <code>CRC</code>, cập nhật <code>OTA</code> & Bootloader.</span>
-                <span data-i18n="en">Ultra-low-power <code>Deep-Sleep</code>, <code>CRC</code> Flash/EEPROM storage, <code>OTA</code> updates & custom Bootloaders.</span>
+                <span data-i18n="vi">Watchdog, lưu Flash/EEPROM bảo vệ <code>CRC</code>, Bootloader tùy biến & xác thực <code>XTEA</code>.</span>
+                <span data-i18n="en">Watchdogs, <code>CRC</code>-protected Flash/EEPROM persistence, custom Bootloaders & <code>XTEA</code> auth.</span>
               </li>
             </ul>
           </article>
 
-          <!-- Pillar 2: Hardware & DFM -->
+          <!-- Pillar 6: Schematic, 2-Layer PCB, EMC & SMT DFM -->
           <article class="pillar-card">
             <div class="pillar-top">
               <div class="pillar-icon">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
               </div>
               <h3>
-                <span data-i18n="vi">Schematic, Layout PCB 2–4 Lớp & DFM</span>
-                <span data-i18n="en">Schematic, 2–4 Layer PCB & Mass DFM</span>
+                <span data-i18n="vi">Schematic, PCB 2 Lớp, EMC & Sản Xuất SMT</span>
+                <span data-i18n="en">Schematic, 2-Layer PCB, EMC & SMT DFM</span>
               </h3>
             </div>
             <ul class="pillar-list">
               <li>
-                <span data-i18n="vi">Thiết kế Schematic phân cấp & Layout PCB 2–4 lớp tối ưu trên <code>Altium Designer</code> và <code>KiCad</code>.</span>
-                <span data-i18n="en">Hierarchical schematics and compact 2–4 layer PCB layouts in <code>Altium Designer</code> and <code>KiCad</code>.</span>
+                <span data-i18n="vi">Thiết kế Schematic phân cấp, lắp ghép 3D xếp tầng & Layout PCB 2 lớp trên <code>Altium Designer</code> và <code>KiCad</code>.</span>
+                <span data-i18n="en">Hierarchical schematics, 3D stacked assemblies & 2-layer PCB layouts in <code>Altium Designer</code> and <code>KiCad</code>.</span>
               </li>
               <li>
-                <span data-i18n="vi">Chống nhiễu công nghiệp (EMC): phân vùng mass độc lập, cách ly quang & nguồn DC-DC cách ly.</span>
-                <span data-i18n="en">Industrial EMC design: zoned ground planes, optocouplers & isolated DC-DC power.</span>
+                <span data-i18n="vi">Phân vùng mặt phẳng mass, khe hở cách điện cao áp <code>220VAC</code>, đi dây vi sai & kiểm soát trở kháng (<code>USB</code>, <code>Ethernet</code>, <code>RF</code>), thermal via stitching & cách ly điện.</span>
+                <span data-i18n="en">Zoned ground planes, <code>220VAC</code> HV creepage/clearance, differential pair & impedance routing (<code>USB</code>, <code>Ethernet</code>, <code>RF</code>), thermal via stitching & galvanic isolation.</span>
               </li>
               <li>
-                <span data-i18n="vi">Xuất trọn bộ hồ sơ gia công SMT: tối ưu chi phí <code>BOM</code>, <code>Gerber</code>, <code>Pick & Place</code> và ghép <code>Panel</code>.</span>
-                <span data-i18n="en">Turnkey SMT production files: cost-optimized <code>BOM</code>, <code>Gerbers</code>, <code>Pick & Place</code> & V-cut panelization.</span>
-              </li>
-            </ul>
-          </article>
-
-          <!-- Pillar 3: Power Electronics & Machines -->
-          <article class="pillar-card">
-            <div class="pillar-top">
-              <div class="pillar-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-              </div>
-              <h3>
-                <span data-i18n="vi">Điện Tử Công Suất & Thiết Bị Công Nghiệp</span>
-                <span data-i18n="en">Power Electronics & Industrial Machines</span>
-              </h3>
-            </div>
-            <ul class="pillar-list">
-              <li>
-                <span data-i18n="vi">Điều khiển động cơ <code>DC PWM</code> (cầu H MOSFET, đảo chiều, khởi động mềm, bảo vệ quá dòng) & <code>BLDC</code>.</span>
-                <span data-i18n="en"><code>PWM DC</code> motor drives (H-bridge MOSFET, direction, soft-start, overcurrent cutoff) & <code>BLDC</code>.</span>
-              </li>
-              <li>
-                <span data-i18n="vi">Đóng cắt công suất lớn: <code>IGBT</code>, <code>Thyristor / TRIAC</code>, <code>SSR</code>, sạc Solar & BMS.</span>
-                <span data-i18n="en">High-power switching: <code>IGBT</code>, <code>Thyristor / TRIAC</code>, <code>SSR</code>, Solar charger & BMS.</span>
-              </li>
-              <li>
-                <span data-i18n="vi">Bo mạch máy pha cà phê thương mại 1–3 Group, lò công nghiệp, máy điện phân & điện tử ô tô <code>12V/24V</code>.</span>
-                <span data-i18n="en">Controllers for 1–3 group commercial espresso machines, industrial ovens & <code>12V/24V</code> automotive units.</span>
-              </li>
-            </ul>
-          </article>
-
-          <!-- Pillar 4: Fieldbus, IoT & HMI -->
-          <article class="pillar-card">
-            <div class="pillar-top">
-              <div class="pillar-icon">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"/></svg>
-              </div>
-              <h3>
-                <span data-i18n="vi">Truyền Thông Công Nghiệp, IoT & HMI</span>
-                <span data-i18n="en">Industrial Fieldbus, IoT Gateways & HMI</span>
-              </h3>
-            </div>
-            <ul class="pillar-list">
-              <li>
-                <span data-i18n="vi">Chuẩn công nghiệp: <code>RS-485 Modbus RTU</code>, <code>CAN Bus</code>, <code>SPI-DMA</code>, đọc cảm biến công nghiệp <code>4–20mA / 0–10V / RTD</code> & <code>PLC 24V</code>.</span>
-                <span data-i18n="en">Industrial buses & sensors: <code>RS-485 Modbus RTU</code>, <code>CAN Bus</code>, <code>SPI-DMA</code>, <code>4–20mA / 0–10V / RTD</code> sensing & <code>24V PLC I/O</code>.</span>
-              </li>
-              <li>
-                <span data-i18n="vi">Gateway đa kết nối: <code>4G LTE / GNSS</code>, <code>LoRa</code>, <code>Ethernet</code>, <code>Zigbee / RF</code>, <code>UHF RFID</code> & <code>MQTT</code>.</span>
-                <span data-i18n="en">Multi-link gateways: <code>4G LTE / GNSS</code>, <code>LoRa</code>, <code>Ethernet</code>, <code>Zigbee / RF</code>, <code>UHF RFID</code> & <code>MQTT</code>.</span>
-              </li>
-              <li>
-                <span data-i18n="vi">Giao diện cảm ứng <code>HMI</code> vẽ đồ thị sóng thời gian thực, LED ma trận cân điện tử & ghi log <code>USB CSV</code>.</span>
-                <span data-i18n="en">Real-time waveform touchscreen <code>HMI</code>, industrial scale displays & <code>FAT32 USB CSV</code> data logging.</span>
+                <span data-i18n="vi">Kiểm tra DRC không lỗi & xuất trọn bộ hồ sơ SMT: <code>BOM</code>, <code>Gerber</code>, <code>Pick & Place</code>, <code>NC Drill</code> lỗ tròn/rãnh & ghép panel <code>V-cut / mouse-bite</code>.</span>
+                <span data-i18n="en">Zero-violation DRC & turnkey SMT deliverables: <code>BOM</code>, <code>Gerber</code>, <code>Pick & Place</code>, round/slot <code>NC Drill</code> & <code>V-cut / mouse-bite</code> panelization.</span>
               </li>
             </ul>
           </article>
@@ -336,8 +390,8 @@
               </div>
               <div class="wf-step">
                 <span class="wf-num"><span data-i18n="vi">BƯỚC 02</span><span data-i18n="en">STEP 02</span></span>
-                <span class="wf-name" data-i18n="vi">Schematic & PCB 2–4 Lớp</span>
-                <span class="wf-name" data-i18n="en">Schematic & 2–4L PCB</span>
+                <span class="wf-name" data-i18n="vi">Schematic & PCB 2 Lớp</span>
+                <span class="wf-name" data-i18n="en">Schematic & 2L PCB</span>
               </div>
               <div class="wf-step">
                 <span class="wf-num"><span data-i18n="vi">BƯỚC 03</span><span data-i18n="en">STEP 03</span></span>
@@ -358,13 +412,13 @@
               <div>
                 <div class="stack-group-label">
                   <span data-i18n="vi">Vi điều khiển & SoC</span>
-                  <span data-i18n="en">Microcontrollers & Wireless SoCs</span>
+                  <span data-i18n="en">MCUs & SoCs</span>
                 </div>
                 <div class="chip-wrap">
-                  <span class="chip highlight">STM32 (G4 / F4 / F1 / L / G0)</span>
-                  <span class="chip highlight">ESP32 / ESP32-S3 / ESP8266</span>
-                  <span class="chip highlight">WCH RISC-V (CH32V003 / V203)</span>
-                  <span class="chip">Nuvoton (MS51 / N76E003)</span>
+                  <span class="chip highlight">STM32 (G4 / F4 / F1 / L0 / G0)</span>
+                  <span class="chip highlight">ESP32 / ESP32-S3 / C3 / C5 / ESP8266</span>
+                  <span class="chip highlight">WCH RISC-V</span>
+                  <span class="chip">Nuvoton 8051</span>
                   <span class="chip">STM8S / STM8L</span>
                   <span class="chip">AVR / PIC</span>
                 </div>
@@ -372,49 +426,85 @@
 
               <div>
                 <div class="stack-group-label">
-                  <span data-i18n="vi">Firmware & RTOS</span>
-                  <span data-i18n="en">Firmware & RTOS</span>
+                  <span data-i18n="vi">Firmware, RTOS & Điều khiển</span>
+                  <span data-i18n="en">Firmware, RTOS & Control</span>
                 </div>
                 <div class="chip-wrap">
                   <span class="chip highlight">Embedded C (C99/C11)</span>
                   <span class="chip highlight">C++</span>
                   <span class="chip highlight">FreeRTOS</span>
+                  <span class="chip">Bare-metal</span>
                   <span class="chip">STM32 HAL / LL</span>
                   <span class="chip">ESP-IDF / PlatformIO</span>
-                  <span class="chip">DMA / PID Control</span>
-                  <span class="chip">Python Tooling</span>
+                  <span class="chip">ADC + DMA</span>
+                  <span class="chip">PID & Phase-Shifted PWM</span>
+                  <span class="chip">Bootloader / OTA</span>
                 </div>
               </div>
 
               <div>
                 <div class="stack-group-label">
-                  <span data-i18n="vi">Giao thức Công nghiệp & IoT</span>
-                  <span data-i18n="en">Fieldbus & IoT Connectivity</span>
+                  <span data-i18n="vi">Analog, Công suất & Âm thanh</span>
+                  <span data-i18n="en">Analog, Power & Audio</span>
                 </div>
                 <div class="chip-wrap">
+                  <span class="chip highlight">Differential AFE & PGA ADC</span>
+                  <span class="chip">Op-Amp & RF LNA</span>
+                  <span class="chip">4–20mA / 0–10V / RTD</span>
+                  <span class="chip">I2S DAC & Class-D/AB Audio</span>
+                  <span class="chip highlight">DC PWM / H-Bridge / BLDC</span>
+                  <span class="chip highlight">AC Phase-Cut Dimmer (TRIAC/Thyristor)</span>
+                  <span class="chip">IGBT / SSR / Isolated DC-DC</span>
+                  <span class="chip">Solar & Battery Charging</span>
+                  <span class="chip">TVS / ESD / Opto Isolation</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="stack-group-label">
+                  <span data-i18n="vi">Chuẩn Giao tiếp & Fieldbus</span>
+                  <span data-i18n="en">Buses & Industrial Fieldbus</span>
+                </div>
+                <div class="chip-wrap">
+                  <span class="chip">I2C / Isolated I2C</span>
+                  <span class="chip">SPI-DMA / UART / 1-Wire</span>
                   <span class="chip highlight">RS-485 Modbus RTU</span>
                   <span class="chip highlight">CAN Bus</span>
-                  <span class="chip highlight">4G LTE / GNSS (SIM7600 / A7680C)</span>
-                  <span class="chip highlight">LoRa / Ethernet</span>
-                  <span class="chip">SPI-DMA / Isolated I2C</span>
-                  <span class="chip">UHF RFID / Zigbee / Sub-GHz RF</span>
-                  <span class="chip">MQTT / HTTP / OTA</span>
+                  <span class="chip highlight">Ethernet / Modbus TCP</span>
+                  <span class="chip">USB CDC / Type-C</span>
+                  <span class="chip">24V PLC DI/DO</span>
                 </div>
               </div>
 
               <div>
                 <div class="stack-group-label">
-                  <span data-i18n="vi">Công suất, Analog & Công cụ EDA</span>
-                  <span data-i18n="en">Power, Analog & EDA Tools</span>
+                  <span data-i18n="vi">IoT Không dây, WebServer & HMI</span>
+                  <span data-i18n="en">IoT Wireless, WebServer & HMI</span>
                 </div>
                 <div class="chip-wrap">
-                  <span class="chip highlight">Altium Designer (2–4L & Panel)</span>
+                  <span class="chip highlight">Wi-Fi / BLE / LoRa / Sub-GHz RF</span>
+                  <span class="chip highlight">4G LTE (PPPoS/SMS) / RFID-UHF</span>
+                  <span class="chip highlight">Embedded WebServer / WebSocket</span>
+                  <span class="chip">MQTT TLS (X.509) / HTTP</span>
+                  <span class="chip">SPIFFS / LittleFS / SoftAP</span>
+                  <span class="chip">Touch HMI / HUB75 / SD FatFs</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="stack-group-label">
+                  <span data-i18n="vi">EDA, Công cụ & Đo kiểm</span>
+                  <span data-i18n="en">EDA, Toolchains & Lab Bring-up</span>
+                </div>
+                <div class="chip-wrap">
+                  <span class="chip highlight">Altium Designer (2L & Panel)</span>
                   <span class="chip highlight">KiCad</span>
-                  <span class="chip highlight">DC Motor PWM / H-Bridge / BLDC</span>
-                  <span class="chip highlight">IGBT / SSR / TRIAC</span>
-                  <span class="chip">4–20mA / 0–10V / RTD / ADS1115</span>
-                  <span class="chip">Keil / IAR / STM32CubeIDE</span>
+                  <span class="chip">STM32CubeIDE / Keil MDK-ARM / IAR</span>
+                  <span class="chip">Proteus</span>
+                  <span class="chip">SWD / SWIM / ICSP Debug</span>
                   <span class="chip">Oscilloscope & Logic Analyzer</span>
+                  <span class="chip">Python Tooling</span>
+                  <span class="chip">Git</span>
                 </div>
               </div>
             </div>
