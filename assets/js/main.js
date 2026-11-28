@@ -18,24 +18,6 @@
     btn.addEventListener('click', () => setLanguage(btn.dataset.setLang));
   });
 
-  // Gallery Category Filter
-  const filterBtns = document.querySelectorAll('.filter-btn');
-  const galleryCards = document.querySelectorAll('.gallery-card');
-
-  filterBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const cat = btn.dataset.filter;
-      filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
-      galleryCards.forEach((card) => {
-        if (cat === 'all' || card.dataset.category === cat) {
-          card.classList.remove('hidden');
-        } else {
-          card.classList.add('hidden');
-        }
-      });
-    });
-  });
-
   // Lightbox Modal for Images
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
