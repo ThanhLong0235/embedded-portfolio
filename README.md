@@ -28,11 +28,11 @@
 ## Công Nghệ | Tech Stack
 
 - **MCUs & SoCs:** `STM32` (`G4 / F4 / F1 / L0 / G0`), `ESP32 / ESP32-S3 / C3 / C5 / ESP8266`, `WCH RISC-V`, `Nuvoton 8051`, `STM8S / STM8L`, `AVR / PIC`
-- **Firmware, RTOS & Control:** `Embedded C (C99/C11)`, `C++`, `FreeRTOS`, `Bare-metal`, `STM32 HAL / LL`, `ESP-IDF / PlatformIO`, `PID & Symmetric PWM`, `Ring Buffer`, `Bootloader / OTA`
-- **Analog, Power & Audio:** `Differential AFE & PGA ADC`, `Op-Amp & RF LNA`, `4–20mA / 0–10V / RTD`, `Class-D/AB Audio`, `DC PWM / H-Bridge / BLDC`, `AC Phase-Cut Dimmer (TRIAC/Thyristor)`, `IGBT / SSR / Isolated DC-DC`, `Solar & Battery Charging`, `Surge / ESD / Isolation`
-- **Buses & Industrial Fieldbus:** `I2C / Isolated I2C`, `SPI-DMA / UART / 1-Wire`, `RS-485 Modbus RTU / RS-232`, `CAN Bus`, `Ethernet / Modbus TCP`, `USB CDC / Host / Type-C`, `24V PLC DI/DO`
-- **IoT Wireless, WebServer & HMI:** `Wi-Fi / BLE / LoRa / Sub-GHz / IR`, `4G LTE / RFID / NB-IoT`, `Embedded WebServer`, `MQTT / HTTP`, `SPIFFS / LittleFS / SoftAP`, `Touch HMI / HUB75 / SD FatFs`
-- **EDA, Toolchains & Lab Bring-up:** `Altium Designer (2L & Panel)`, `KiCad`, `STM32CubeIDE / Keil MDK-ARM / IAR`, `Proteus`, `SWD / SWIM Debug`, `Oscilloscope & Logic Analyzer`, `Python Tooling`, `Git`
+- **Firmware, RTOS & Control:** `Embedded C (C99/C11)`, `C++`, `FreeRTOS`, `Bare-metal`, `STM32 HAL / LL`, `ESP-IDF / PlatformIO`, `PID & PWM`, `Ring Buffer`, `Bootloader / OTA`
+- **Power & Sensing:** `4–20mA / 0–10V / RTD`, `DC PWM / H-Bridge / BLDC`, `IGBT / SSR / Isolated DC-DC`, `Solar & Battery Charging`, `ESD / Isolation`
+- **Buses & Industrial Fieldbus:** `I2C`, `SPI / UART / 1-Wire`, `RS-485 Modbus RTU / RS-232`, `CAN Bus`, `Ethernet / Modbus TCP`, `USB Type-C`, `24V PLC DI/DO`
+- **IoT Wireless, WebServer & HMI:** `Wi-Fi / BLE / LoRa / RF`, `4G LTE / RFID / NB-IoT`, `Embedded WebServer`, `MQTT / HTTP`, `SPIFFS / LittleFS`, `Touch HMI / HUB75 / SD FatFs`
+- **EDA, Toolchains & Lab Bring-up:** `Altium Designer (2L)`, `KiCad`, `STM32CubeIDE / Keil MDK-ARM / IAR`, `SWD / SWIM Debug`, `Oscilloscope & Logic Analyzer`, `Python Tooling`, `Git`
 
 ---
 
