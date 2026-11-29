@@ -20,7 +20,7 @@
 | Chuyên môn / Domain | Kỹ năng thực chiến / Key Capabilities |
 | :--- | :--- |
 | **Giao Tiếp & Truyền Thông / Communication & Protocols** | Bus nội mạch (`I2C` cách ly & DMA, `SPI-DMA`, `UART` DMA/CRC, `1-Wire`, `I2S`); công nghiệp & có dây (`RS-485 Modbus RTU` cách ly, `CAN Bus`, `Ethernet / Modbus TCP`, `USB CDC / Type-C`, `PLC 24V DI/DO`); không dây & di động (`Wi-Fi`, `BLE`, `LoRa`, `RF 433 MHz / 2.4 GHz`, `UHF RFID`, `4G LTE` PPPoS/SMS dự phòng đa kênh); giao thức IoT (`HTTP / AsyncWebServer`, `WebSockets`, `MQTT TLS X.509`, `JSON/CSV`, `SoftAP`, `OTA`). |
-| **MCU, Mạch & Thuật Toán / MCUs, Circuits & Algorithms** | Họ `STM32` (G4/F4/F1/L0/G0), `ESP32/S3/C3/C5`, `WCH RISC-V`, `Nuvoton 8051`, `STM8`, `PIC` & `AVR`; mạch đo lường & HMI (loadcell, `PT100 RTD`, `4–20mA / 0–10V`, `Op-Amp`, âm thanh `Class-D/AB`, `HMI`, `HUB75`, `SD FatFs`); công suất & động cơ (`AC-DC / DC-DC`, sạc solar/pin, cầu H `MOSFET`, `BLDC/FOC` 3 pha, `IGBT`, `TRIAC/Thyristor`, `SSR`); firmware & thuật toán (`Bare-metal / FreeRTOS`, `PID`, `PWM đối xứng`, `ring buffer vòng`, FSM, `Deep-Sleep`, `CRC`, `XTEA`). |
+| **MCU, Mạch & Thuật Toán / MCUs, Circuits & Algorithms** | Họ `STM32` (G4/F4/F1/L0/G0), `ESP32/S3/C3/C5`, `WCH RISC-V`, `Nuvoton 8051`, `STM8`, `PIC` & `AVR`; mạch đo lường & HMI (loadcell, `PT100 RTD`, `4–20mA / 0–10V`, `Op-Amp`, âm thanh `Class-D/AB`, `HMI`, `HUB75`, `SD FatFs`); công suất & động cơ (`AC-DC / DC-DC`, sạc solar/pin, cầu H `MOSFET`, `BLDC/FOC` 3 pha, `IGBT`, `TRIAC/Thyristor`, `SSR`); firmware & thuật toán (`Bare-metal / FreeRTOS`, `PID`, `PWM đối xứng`, `Ring Buffer`, `Deep-Sleep`, `CRC`, `XTEA`). |
 | **Phần Cứng, PCB & Sản Xuất / Hardware, PCB & Production** | Schematic phân cấp, Layout PCB `2 lớp & 4 lớp` trên `Altium Designer` và `KiCad`; EMC & cách ly cao áp (phân vùng mass, cách ly, chống ngược cực/ESD/EMI, trở kháng `USB/Ethernet/RF`); đồng bộ cơ khí 3D đa bo xếp tầng với vỏ nhôm/nhựa; đo kiểm Oscilloscope (`Rev V1 → V4`), DRC sạch lỗi, hồ sơ SMT (`BOM`, `Gerber`, `Pick & Place`, panel `V-cut`) & gá test QC. |
 
 ---
@@ -28,7 +28,7 @@
 ## Công Nghệ | Tech Stack
 
 - **MCUs & SoCs:** `STM32` (`G4 / F4 / F1 / L0 / G0`), `ESP32 / ESP32-S3 / C3 / C5 / ESP8266`, `WCH RISC-V`, `Nuvoton 8051`, `STM8S / STM8L`, `AVR / PIC`
-- **Firmware, RTOS & Control:** `Embedded C (C99/C11)`, `C++`, `FreeRTOS`, `Bare-metal`, `STM32 HAL / LL`, `ESP-IDF / PlatformIO`, `PID & Symmetric PWM`, `Circular Ring Buffer`, `Bootloader / OTA`
+- **Firmware, RTOS & Control:** `Embedded C (C99/C11)`, `C++`, `FreeRTOS`, `Bare-metal`, `STM32 HAL / LL`, `ESP-IDF / PlatformIO`, `PID & Symmetric PWM`, `Ring Buffer`, `Bootloader / OTA`
 - **Analog, Power & Audio:** `Differential AFE & PGA ADC`, `Op-Amp & RF LNA`, `4–20mA / 0–10V / RTD`, `I2S DAC & Class-D/AB Audio`, `DC PWM / H-Bridge / BLDC`, `AC Phase-Cut Dimmer (TRIAC/Thyristor)`, `IGBT / SSR / Isolated DC-DC`, `Solar & Battery Charging`, `Surge / ESD / Isolation`
 - **Buses & Industrial Fieldbus:** `I2C / Isolated I2C`, `SPI-DMA / UART / 1-Wire`, `RS-485 Modbus RTU`, `CAN Bus`, `Ethernet / Modbus TCP`, `USB CDC / Type-C`, `24V PLC DI/DO`
 - **IoT Wireless, WebServer & HMI:** `Wi-Fi / BLE / LoRa / Sub-GHz RF`, `4G LTE (PPPoS/SMS) / RFID-UHF`, `Embedded WebServer / WebSocket`, `MQTT TLS (X.509) / HTTP`, `SPIFFS / LittleFS / SoftAP`, `Touch HMI / HUB75 / SD FatFs`
