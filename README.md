@@ -10,8 +10,8 @@
 
 ## Giới Thiệu | Summary
 
-- **Tiếng Việt:** Kỹ sư R&D Phần cứng & Firmware Nhúng (**3+ năm kinh nghiệm**), trực tiếp phát triển **30+ dự án & mẫu bo mạch thương mại – công nghiệp**. Làm chủ trọn quy trình từ thiết kế Schematic, Layout PCB 2 lớp đến lập trình Firmware **Bare-metal / FreeRTOS**, đo kiểm tải và bàn giao hồ sơ SMT hàng loạt.
-- **English:** Full-cycle Embedded Hardware & Firmware R&D Engineer (**3+ years of experience**) with hands-on delivery across **30+ commercial & industrial projects** — owning schematic capture, 2-layer EMC-hardened PCB layout, deterministic **Bare-metal / FreeRTOS** firmware, bench validation, and mass-production SMT release.
+- **Tiếng Việt:** Kỹ sư R&D Phần cứng & Firmware Nhúng (**3+ năm kinh nghiệm**), trực tiếp phát triển **30+ dự án & mẫu bo mạch thương mại – công nghiệp**. Làm chủ trọn quy trình từ thiết kế Schematic, Layout PCB đến lập trình Firmware **Bare-metal / FreeRTOS**, đo kiểm tải và bàn giao hồ sơ SMT hàng loạt.
+- **English:** Full-cycle Embedded Hardware & Firmware R&D Engineer (**3+ years of experience**) with hands-on delivery across **30+ commercial & industrial projects** — owning schematic capture, EMC-hardened PCB layout, deterministic **Bare-metal / FreeRTOS** firmware, bench validation, and mass-production SMT release.
 
 ---
 
@@ -21,7 +21,7 @@
 | :--- | :--- |
 | **Giao Tiếp & Truyền Thông / Communication & Protocols** | **Giao tiếp:** `I2C`, `SPI`, `UART`, `1-Wire`, `PWM`, `SWD/SWIM`; **Công nghiệp & có dây:** `RS-485 Modbus RTU`, `RS-232`, `CAN Bus`, `Ethernet`, `Modbus TCP`, `USB CDC/Host/Type-C`, `PLC 24V DI/DO`; **Không dây & di động:** `Wi-Fi`, `BLE`, `LoRa`, `RF 433 MHz / 2.4 GHz`, `IR`, `RFID`, `4G LTE`, `NB-IoT`; **Giao thức IoT & Web:** `HTTP`, `MQTT`, `JSON/CSV`, `SoftAP`, `OTA`. |
 | **MCU, Mạch & Thuật Toán / MCUs, Circuits & Algorithms** | Họ `STM32` (G4/F4/F1/L0/G0), `ESP32/S3/C3/C5`, `WCH RISC-V`, `Nuvoton 8051`, `STM8`, `PIC` & `AVR`; mạch đo lường & HMI (loadcell, `PT100 RTD`, `4–20mA / 0–10V`, `Op-Amp`, âm thanh `Class-D/AB`, `HMI`, `HUB75`, `SD FatFs`); công suất & động cơ (`AC-DC / DC-DC`, sạc solar/pin, cầu H `MOSFET`, `BLDC`, `IGBT`, `TRIAC/Thyristor`, `SSR`); firmware & thuật toán (`Bare-metal / FreeRTOS`, `PID`, `PWM đối xứng`, `Ring Buffer`, `Deep-Sleep`, `CRC`, `XTEA`). |
-| **Phần Cứng, PCB & Sản Xuất / Hardware, PCB & Production** | Schematic phân cấp, Layout PCB `2 lớp & 4 lớp` trên `Altium Designer` và `KiCad`; EMC & cách ly cao áp (phân vùng mass, cách ly, chống ngược cực/ESD/EMI, trở kháng `USB/Ethernet/RF`); đồng bộ cơ khí 3D đa bo xếp tầng với vỏ nhôm/nhựa; đo kiểm Oscilloscope, hồ sơ SMT (`BOM`, `Gerber`, `Pick & Place`, panel). |
+| **Phần Cứng, PCB & Sản Xuất / Hardware, PCB & Production** | Schematic phân cấp, Layout PCB trên `Altium Designer` và `KiCad`; EMC & cách ly cao áp (phân vùng mass, cách ly, chống ngược cực/ESD/EMI, trở kháng `USB/Ethernet/RF`); đồng bộ cơ khí 3D đa bo xếp tầng với vỏ nhôm/nhựa; đo kiểm Oscilloscope, hồ sơ SMT (`BOM`, `Gerber`, `Pick & Place`, panel). |
 
 ---
 
@@ -32,7 +32,7 @@
 - **Power & Sensing:** `4–20mA / 0–10V / RTD`, `DC PWM / H-Bridge / BLDC`, `IGBT / SSR / Isolated DC-DC`, `Solar & Battery Charging`, `ESD / Isolation`
 - **Buses & Industrial Fieldbus:** `I2C`, `SPI / UART / 1-Wire`, `RS-485 Modbus RTU / RS-232`, `CAN Bus`, `Ethernet / Modbus TCP`, `USB Type-C`, `24V PLC DI/DO`
 - **IoT Wireless, WebServer & HMI:** `Wi-Fi / BLE / LoRa / RF`, `4G LTE / RFID / NB-IoT`, `Embedded WebServer`, `MQTT / HTTP`, `SPIFFS / LittleFS`, `Touch HMI / HUB75 / SD FatFs`
-- **EDA, Toolchains & Lab Bring-up:** `Altium Designer (2L)`, `KiCad`, `STM32CubeIDE / Keil MDK-ARM / IAR`, `SWD / SWIM Debug`, `Oscilloscope & Logic Analyzer`, `Python Tooling`, `Git`
+- **EDA, Toolchains & Lab Bring-up:** `Altium Designer`, `KiCad`, `STM32CubeIDE / Keil MDK-ARM / IAR`, `SWD / SWIM Debug`, `Oscilloscope & Logic Analyzer`, `Python Tooling`, `Git`
 
 ---
 
