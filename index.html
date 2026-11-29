@@ -431,7 +431,7 @@
       </div>
     </section>
 
-    <!-- Live Hardware Video Demos (6 Videos) -->
+    <!-- Live Hardware Video Demos (4 Videos) -->
     <section id="videos" class="section">
       <div class="container">
         <div class="section-header">
@@ -537,57 +537,11 @@
               </p>
             </div>
           </article>
-
-          <!-- Video 5 -->
-          <article class="video-card">
-            <div class="video-stage">
-              <video controls preload="metadata" playsinline muted>
-                <source src="assets/media/demo-overload-timer-controller.mp4?v=2" type="video/mp4" />
-              </video>
-            </div>
-            <div class="video-body">
-              <div class="video-meta">
-                <span class="video-tag"><span data-i18n="vi">Đo dòng tải — Lưu EEPROM</span><span data-i18n="en">Current Sense — EEPROM</span></span>
-                <span class="video-silent-note"><span data-i18n="vi">Không tiếng</span><span data-i18n="en">Silent Demo</span></span>
-              </div>
-              <h3>
-                <span data-i18n="vi">Giám sát dòng tải, ngắt quá dòng & hẹn giờ lưu EEPROM</span>
-                <span data-i18n="en">Programmable Overload Cutoff & Digital Timer</span>
-              </h3>
-              <p>
-                <span data-i18n="vi">Đo dòng thời gian thực, cài ngưỡng cắt bảo vệ 0–100% và lưu cấu hình bền vững khi mất điện.</span>
-                <span data-i18n="en">Real-time load current sensing with configurable 0–100% trip limits and EEPROM retention.</span>
-              </p>
-            </div>
-          </article>
-
-          <!-- Video 6 -->
-          <article class="video-card">
-            <div class="video-stage">
-              <video controls preload="metadata" playsinline muted poster="assets/media/lowpower-valve-controller.jpg">
-                <source src="assets/media/demo-lowpower-sensor-eeprom.mp4?v=2" type="video/mp4" />
-              </video>
-            </div>
-            <div class="video-body">
-              <div class="video-meta">
-                <span class="video-tag"><span data-i18n="vi">Ngủ sâu Deep-Sleep — Lưu Flash</span><span data-i18n="en">Deep-Sleep — Flash Retention</span></span>
-                <span class="video-silent-note"><span data-i18n="vi">Không tiếng</span><span data-i18n="en">Silent Demo</span></span>
-              </div>
-              <h3>
-                <span data-i18n="vi">Mạch cảm biến ngủ sâu tiết kiệm pin & lưu thông số Flash</span>
-                <span data-i18n="en">Deep-Sleep Battery Controller & Power-Loss Retention</span>
-              </h3>
-              <p>
-                <span data-i18n="vi">Đánh thức MCU từ Deep-Sleep, cài ngưỡng trên màn hình rời và kiểm chứng giữ dữ liệu khi ngắt nguồn.</span>
-                <span data-i18n="en">Wake-from-deep-sleep with detachable 7-segment setup and verified power-cycle Flash retention.</span>
-              </p>
-            </div>
-          </article>
         </div>
       </div>
     </section>
 
-    <!-- Curated Visual Hardware & 3D PCB Gallery (12 Items) -->
+    <!-- Curated Visual Hardware & 3D PCB Gallery (13 Items) -->
     <section id="gallery" class="section">
       <div class="container">
         <div class="section-header">
@@ -781,6 +735,42 @@
                 <span data-i18n="vi">Thiết kế mạch đồng bộ khuôn vỏ hộp, giắc kết nối &amp; thành phẩm</span>
                 <span data-i18n="en">Enclosure-Integrated PCB Design &amp; Turnkey Product Packaging</span>
               </h3>
+            </div>
+          </article>
+
+          <!-- 12. Programmable Overload Cutoff & Digital Timer (Altium 3D + Real PCBA) -->
+          <article class="gallery-card" data-lightbox>
+            <div class="gallery-thumb">
+              <img src="assets/media/overload-timer-3d-and-pcb.jpg" alt="Programmable Overload Cutoff and Digital Timer Board Altium 3D Front/Back Layout and Real Assembled PCBA" loading="lazy" />
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-cat"><span data-i18n="vi">Altium 3D &amp; Mạch Thực Tế — Đo dòng &amp; Bảo vệ tải</span><span data-i18n="en">Altium 3D &amp; Real PCBA — Current Sense &amp; Cutoff</span></span>
+              <h3 class="gallery-title">
+                <span data-i18n="vi">Mạch giám sát dòng tải, ngắt quá dòng &amp; hẹn giờ lưu EEPROM</span>
+                <span data-i18n="en">Programmable Overload Cutoff &amp; Digital Timer Board</span>
+              </h3>
+              <p class="gallery-desc">
+                <span data-i18n="vi">Đo dòng qua điện trở shunt, đóng cắt tải MOSFET kèm tản nhiệt, cài ngưỡng cắt bảo vệ và lưu cấu hình bền vững khi mất điện.</span>
+                <span data-i18n="en">Shunt-based load current sensing, heatsinked MOSFET switching, configurable overload trip limits, and power-loss EEPROM retention.</span>
+              </p>
+            </div>
+          </article>
+
+          <!-- 13. Deep-Sleep Battery Pump & Solenoid Valve Controller (Altium 3D + Real PCBA) -->
+          <article class="gallery-card" data-lightbox>
+            <div class="gallery-thumb">
+              <img src="assets/media/lowpower-valve-3d-and-pcb.jpg" alt="Deep-Sleep Battery Pump and Solenoid Valve Controller Altium 3D PCB Layout and Assembled Hardware with Detachable 7-Segment Display" loading="lazy" />
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-cat"><span data-i18n="vi">Altium 3D &amp; Mạch Thực Tế — Tiết kiệm năng lượng</span><span data-i18n="en">Altium 3D &amp; Real PCBA — Ultra-Low-Power</span></span>
+              <h3 class="gallery-title">
+                <span data-i18n="vi">Mạch điều khiển bơm &amp; van điện từ ngủ sâu dùng pin (STM8L)</span>
+                <span data-i18n="en">Deep-Sleep Battery Pump &amp; Solenoid Valve Controller (STM8L)</span>
+              </h3>
+              <p class="gallery-desc">
+                <span data-i18n="vi">Đánh thức từ chế độ ngủ sâu, cài ngưỡng qua màn hình LED 7 đoạn tháo rời, lưu thông số vào Flash và điều khiển bơm cùng van điện từ.</span>
+                <span data-i18n="en">Wakes from deep-sleep to drive a mini pump and solenoid valve, featuring a detachable 7-segment setup module and Flash parameter retention.</span>
+              </p>
             </div>
           </article>
         </div>
