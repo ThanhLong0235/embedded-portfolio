@@ -183,20 +183,20 @@
             </div>
             <ul class="pillar-list">
               <li>
-                <span data-i18n="vi"><strong>Bus nội mạch:</strong> I2C (cách ly, DMA), SPI-DMA, UART (DMA idle-line, CRC), 1-Wire & I2S.</span>
-                <span data-i18n="en"><strong>Board buses:</strong> I2C (isolated, DMA), SPI-DMA, UART (DMA idle-line, CRC), 1-Wire & I2S.</span>
+                <span data-i18n="vi"><strong>Giao tiếp:</strong> I2C, SPI, UART, 1-Wire, I2S, PWM & SWD/SWIM/ICSP.</span>
+                <span data-i18n="en"><strong>Interfaces:</strong> I2C, SPI, UART, 1-Wire, I2S, PWM & SWD/SWIM/ICSP.</span>
               </li>
               <li>
-                <span data-i18n="vi"><strong>Công nghiệp & có dây:</strong> RS-485 Modbus RTU cách ly, CAN Bus, Ethernet/Modbus TCP, USB CDC/Type-C & PLC 24V DI/DO.</span>
-                <span data-i18n="en"><strong>Industrial & wired:</strong> Isolated RS-485 Modbus RTU, CAN Bus, Ethernet/Modbus TCP, USB CDC/Type-C & 24V PLC DI/DO.</span>
+                <span data-i18n="vi"><strong>Công nghiệp & có dây:</strong> RS-485 Modbus RTU, RS-232, CAN Bus, Ethernet, Modbus TCP, SFP quang, USB CDC/Host/Type-C & PLC 24V DI/DO.</span>
+                <span data-i18n="en"><strong>Industrial & wired:</strong> RS-485 Modbus RTU, RS-232, CAN Bus, Ethernet, Modbus TCP, SFP Fiber, USB CDC/Host/Type-C & 24V PLC DI/DO.</span>
               </li>
               <li>
-                <span data-i18n="vi"><strong>Không dây & di động:</strong> Wi-Fi, BLE, LoRa, RF 433 MHz / 2.4 GHz, UHF RFID & 4G LTE (PPPoS/SMS) dự phòng đa kênh.</span>
-                <span data-i18n="en"><strong>Wireless & cellular:</strong> Wi-Fi, BLE, LoRa, 433 MHz / 2.4 GHz RF, UHF RFID & multi-link 4G LTE (PPPoS/SMS).</span>
+                <span data-i18n="vi"><strong>Không dây & di động:</strong> Wi-Fi, BLE, Bluetooth Audio, LoRa, RF 433 MHz / 2.4 GHz, IR, UHF RFID, 4G LTE & NB-IoT.</span>
+                <span data-i18n="en"><strong>Wireless & cellular:</strong> Wi-Fi, BLE, Bluetooth Audio, LoRa, 433 MHz / 2.4 GHz RF, IR, UHF RFID, 4G LTE & NB-IoT.</span>
               </li>
               <li>
-                <span data-i18n="vi"><strong>Giao thức IoT & Web:</strong> HTTP/AsyncWebServer, WebSockets, MQTT TLS (X.509), API JSON/CSV, SoftAP & OTA.</span>
-                <span data-i18n="en"><strong>IoT & web stack:</strong> HTTP/AsyncWebServer, WebSockets, MQTT TLS (X.509), JSON/CSV APIs, SoftAP & OTA.</span>
+                <span data-i18n="vi"><strong>Giao thức IoT & Web:</strong> HTTP, AsyncWebServer, WebSockets, MQTT TLS/mTLS, AWS IoT, NTP, mDNS, TCP Socket, API JSON/CSV, SoftAP & OTA.</span>
+                <span data-i18n="en"><strong>IoT & web stack:</strong> HTTP, AsyncWebServer, WebSockets, MQTT TLS/mTLS, AWS IoT, NTP, mDNS, TCP Sockets, JSON/CSV APIs, SoftAP & OTA.</span>
               </li>
             </ul>
           </article>
@@ -399,10 +399,10 @@
                 <div class="chip-wrap">
                   <span class="chip">I2C / Isolated I2C</span>
                   <span class="chip">SPI-DMA / UART / 1-Wire</span>
-                  <span class="chip highlight">RS-485 Modbus RTU</span>
+                  <span class="chip highlight">RS-485 Modbus RTU / RS-232</span>
                   <span class="chip highlight">CAN Bus</span>
-                  <span class="chip highlight">Ethernet / Modbus TCP</span>
-                  <span class="chip">USB CDC / Type-C</span>
+                  <span class="chip highlight">Ethernet / Modbus TCP / SFP Fiber</span>
+                  <span class="chip">USB CDC / Host / Type-C</span>
                   <span class="chip">24V PLC DI/DO</span>
                 </div>
               </div>
@@ -413,11 +413,12 @@
                   <span data-i18n="en">IoT Wireless, WebServer & HMI</span>
                 </div>
                 <div class="chip-wrap">
-                  <span class="chip highlight">Wi-Fi / BLE / LoRa / Sub-GHz RF</span>
-                  <span class="chip highlight">4G LTE (PPPoS/SMS) / RFID-UHF</span>
+                  <span class="chip highlight">Wi-Fi / BLE / BT Audio / LoRa / Sub-GHz / IR</span>
+                  <span class="chip highlight">4G LTE / UHF RFID / NB-IoT</span>
                   <span class="chip highlight">Embedded WebServer / WebSocket</span>
-                  <span class="chip">MQTT TLS (X.509) / HTTP</span>
-                  <span class="chip">SPIFFS / LittleFS / SoftAP</span>
+                  <span class="chip">MQTT TLS/mTLS / AWS IoT / HTTP</span>
+                  <span class="chip">NTP / mDNS / TCP Sockets / SoftAP</span>
+                  <span class="chip">SPIFFS / LittleFS</span>
                   <span class="chip">Touch HMI / HUB75 / SD FatFs</span>
                 </div>
               </div>
